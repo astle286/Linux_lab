@@ -1,0 +1,66 @@
+astle@astle-MS-7D12:~/linux_lab$ sudo ss -tuln | grep ':22'
+tcp   LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*          
+tcp   LISTEN 0      4096            [::]:22            [::]:*          
+astle@astle-MS-7D12:~/linux_lab$ curl -s https://httpbin.org/get | head -n 5
+{
+  "args": {}, 
+  "headers": {
+    "Accept": "*/*", 
+    "Host": "httpbin.org", 
+astle@astle-MS-7D12:~/linux_lab$ curl -o reponse.json https://httpbin.org/json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   429  100   429    0     0    402      0  0:00:01  0:00:01 --:--:--   402
+astle@astle-MS-7D12:~/linux_lab$ ls
+backup_data.txt  count.sh  debug_log.txt  greet.sh  mo.sh     README.md     safe_rm.sh  test.txt
+backup.sh        data.txt  file_check.sh  log.txt   projects  reponse.json  secret.txt  trash
+astle@astle-MS-7D12:~/linux_lab$ cat reponse.json
+{
+  "slideshow": {
+    "author": "Yours Truly", 
+    "date": "date of publication", 
+    "slides": [
+      {
+        "title": "Wake up to WonderWidgets!", 
+        "type": "all"
+      }, 
+      {
+        "items": [
+          "Why <em>WonderWidgets</em> are great", 
+          "Who <em>buys</em> WonderWidgets"
+        ], 
+        "title": "Overview", 
+        "type": "all"
+      }
+    ], 
+    "title": "Sample Slide Show"
+  }
+}
+astle@astle-MS-7D12:~/linux_lab$ sudo ss -tuln | grep ':8080'
+astle@astle-MS-7D12:~/linux_lab$ sudo ss -tuln | grep ':8080'
+tcp   LISTEN 0      5            0.0.0.0:8080       0.0.0.0:*
+
+astle@astle-MS-7D12:~/linux_lab$ ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519-N""
+Generating public/private ed25519 key pair.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/astle/.ssh/id_ed25519-N
+Your public key has been saved in /home/astle/.ssh/id_ed25519-N.pub
+The key fingerprint is:
+SHA256:ET4aqBtE9p0oCVKGFNacHYaHRtM3u8NQuPr21Ee8s8Q astle@astle-MS-7D12
+The key's randomart image is:
++--[ED25519 256]--+
+|+*Xo*oo .        |
+|+= XoO * .       |
+|  = = B *        |
+| . o o + o.      |
+|  o . + S  o     |
+|   +   +. o .    |
+|  . .  ... E     |
+|     o.   o o    |
+|    . ..   .     |
++----[SHA256]-----+
+astle@astle-MS-7D12:~/linux_lab$ cat ~/.ssh/id_ed25519.pub
+cat: /home/astle/.ssh/id_ed25519.pub: No such file or directory
+astle@astle-MS-7D12:~/linux_lab$ cat ~/.ssh/id_ed25519-N.pub
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICz/mAVEVr956cd8Zcr8wTA7nKgAqNYqk4lC8Q1fA9M0 astle@astle-MS-7D12
